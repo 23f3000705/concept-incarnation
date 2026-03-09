@@ -1,0 +1,6 @@
+{
+  "prompt": "A hyper-realistic cinematic photograph inside an enormous industrial warehouse transformed into a branching labyrinth of corridors. In the foreground a lone traveler with a backpack stands facing multiple open doorways. Each doorway leads to corridors that split into further corridors, and those pathways split again deeper into the structure, creating a rapidly multiplying network of routes. From an elevated perspective the viewer sees the architecture expanding outward like a branching tree of hallways. The environment is physically plausible: concrete walls, steel beams, industrial lighting, dust in the air, realistic warehouse materials. Soft overhead lights cast long shadows revealing deeper layers of branching corridors stretching far into the distance. Shot with a cinematic wide-angle lens and deep depth of field. The scene conveys overwhelming scale and the feeling that the number of possible paths grows faster and faster. No diagrams, charts, numbers, equations, symbols or text.",
+  "model": "Gemini Image Generation",
+  "concept": "curse of dimensionality",
+  "metaphor": "A warehouse maze where corridors branch repeatedly into more corridors, showing how the number of possible paths explodes as dimensions increase."
+}
